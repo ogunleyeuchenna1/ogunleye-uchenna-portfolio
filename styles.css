@@ -455,6 +455,24 @@ h3 {
 .tone-blue {
   background: #24334b;
 }
+.tone-university {
+  background: #23423f;
+}
+.project-visual .university-preview {
+  /* Show the application below the browser chrome in the supplied screenshot. */
+  aspect-ratio: 1920 / 953;
+  object-position: bottom;
+}
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 22px;
+}
+.repository-status {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
 .tone-green {
   background: #253c32;
 }
